@@ -1,0 +1,3 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2627648042	Play_Campfire_Ambiece			\Default Work Unit\Ambience\Play_Campfire_Ambiece	
+

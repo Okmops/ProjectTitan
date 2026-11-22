@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "2627648042",
+    "Type": "Event",
+    "GUID": "{C652BCF6-4D1C-46F6-9ECE-BA630198259E}",
+    "Language": "SFX",
+    "Hash": "{68C56341-E44B-848E-0C45-EED27DB31393}",
+    "ObjectPath": "Play_Campfire_Ambiece",
+    "ShortName": "Play_Campfire_Ambiece",
+    "Path": "Event/Play_Campfire_Ambiece.bnk",
+    "Media": [
+     {
+      "Id": "764847580",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Soundly Audio\\Fire, Burning, In Fireplace, Spit, Rumble, Crackle 03 SND31381 1.wav",
+      "Path": "Media/764847580.wem",
+      "CachePath": "1B/{1B47827B-A1BE-01C1-E532-F488EC66F81B}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "2627648042",
+      "Name": "Play_Campfire_Ambiece",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\Play_Campfire_Ambiece",
+      "GUID": "{C652BCF6-4D1C-46F6-9ECE-BA630198259E}",
+      "Color": "13",
+      "MaxAttenuation": "50",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "764847580"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{FFD74F52-A3C4-3FA4-E387-C1FAD7E7EB73}"
+ }
+}

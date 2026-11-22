@@ -1,0 +1,48 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "811708576",
+    "Type": "Event",
+    "GUID": "{A65EFD84-6862-4E17-92B2-AEF83ADACB5D}",
+    "Language": "SFX",
+    "Hash": "{8B4FE00C-1CB2-6C84-B19D-623495DA74EC}",
+    "ObjectPath": "Play_Forest_Ambience",
+    "ShortName": "Play_Forest_Ambience",
+    "Path": "Event/Play_Forest_Ambience.bnk",
+    "Media": [
+     {
+      "Id": "307225485",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Loose",
+      "ShortName": "Soundly Audio\\Forest, Daytime, Birds, Outdoors, Nature, Spring.wav",
+      "Path": "Media/307225485.wem",
+      "CachePath": "2F/{2F490920-89BE-1D8E-AAED-2389886F4D1D}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "811708576",
+      "Name": "Play_Forest_Ambience",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\Play_Forest_Ambience",
+      "GUID": "{A65EFD84-6862-4E17-92B2-AEF83ADACB5D}",
+      "Color": "13",
+      "MaxAttenuation": "4000",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "307225485"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{34090173-45B2-42C6-8452-33EFB590FE70}"
+ }
+}

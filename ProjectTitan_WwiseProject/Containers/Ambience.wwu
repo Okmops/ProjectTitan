@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}" SchemaVersion="133">
+	<Containers>
+		<WorkUnit Name="Ambience" ID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="13"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Sound Name="Forest_Ambience" ID="{0567EF66-4AB4-4D4B-AC27-DCD0845FFAC1}" ShortID="238672875">
+					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-4</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Att_Forest_Amb_2D" ID="{B4C755E0-DAFA-42B6-A9DB-AA4A02BE8655}" WorkUnitID="{C6E96662-02B1-4795-A88E-A65BDC72CF73}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0F20187F-604A-4FA8-98BB-7D9BDDBF99CC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35CACAD5-BB9B-42A3-A27A-1496B15268FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Forest, Daytime, Birds, Outdoors, Nature, Spring" ID="{04D307AA-1D24-4181-9068-360B1E3AE984}">
+							<PropertyList>
+								<Property Name="FadeInDuration" Type="Real64" Value="2.75859"/>
+								<Property Name="FadeOutDuration" Type="Real64" Value="2.58613"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>Soundly Audio\Forest, Daytime, Birds, Outdoors, Nature, Spring.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="307225485"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Forest, Daytime, Birds, Outdoors, Nature, Spring" ID="{04D307AA-1D24-4181-9068-360B1E3AE984}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Campfire_Amb" ID="{E0BD57DD-DE87-48B1-A7D6-DD78A515EAA8}" ShortID="875790079">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Att_Campfire_Amb_3D" ID="{3E577709-C06C-492E-8A85-B9C9962CF73B}" WorkUnitID="{C6E96662-02B1-4795-A88E-A65BDC72CF73}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{0F20187F-604A-4FA8-98BB-7D9BDDBF99CC}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{35CACAD5-BB9B-42A3-A27A-1496B15268FD}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Fire, Burning, In Fireplace, Spit, Rumble, Crackle 03 SND31381 1" ID="{BB9B1298-3971-41CC-BE19-9F5E5882573A}">
+							<PropertyList>
+								<Property Name="TrimEnd" Type="Real64" Value="36.41483"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>Soundly Audio\Fire, Burning, In Fireplace, Spit, Rumble, Crackle 03 SND31381 1.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="764847580"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Fire, Burning, In Fireplace, Spit, Rumble, Crackle 03 SND31381 1" ID="{BB9B1298-3971-41CC-BE19-9F5E5882573A}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

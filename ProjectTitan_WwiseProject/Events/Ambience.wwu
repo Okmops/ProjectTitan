@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B69D932B-8A8A-4F35-81D4-9CD86FDADB98}" SchemaVersion="133" RootDocumentID="{93EFA61D-CC5F-45D8-9E32-15A99537AE33}" ParentDocumentID="{93EFA61D-CC5F-45D8-9E32-15A99537AE33}">
+	<Events>
+		<WorkUnit Name="Ambience" ID="{B69D932B-8A8A-4F35-81D4-9CD86FDADB98}" OwnerID="{93EFA61D-CC5F-45D8-9E32-15A99537AE33}" PersistMode="Nested">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="13"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Event Name="Play_Campfire_Ambiece" ID="{C652BCF6-4D1C-46F6-9ECE-BA630198259E}">
+					<ChildrenList>
+						<Action Name="" ID="{9DF1AF98-9185-4427-804B-56EE423F5383}" ShortID="888828847">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Campfire_Amb" ID="{E0BD57DD-DE87-48B1-A7D6-DD78A515EAA8}" WorkUnitID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{AB12BCE2-93B6-40B6-AB53-1D750FD69F68}" ShortID="28721878">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="36"/>
+								<Property Name="SeekPercent" Type="Real64" Value="50">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{34A73A96-D6FF-47EE-8E2D-EC0A5ACBE83F}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="87"/>
+													<Property Name="Min" Type="Real64" Value="-100"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Campfire_Amb" ID="{E0BD57DD-DE87-48B1-A7D6-DD78A515EAA8}" WorkUnitID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Campfire_Ambiece" ID="{5C46AC3D-9576-4560-B7E6-86D996CD0A82}">
+					<ChildrenList>
+						<Action Name="" ID="{B6EE263D-C286-4467-A199-5B145D363A60}" ShortID="670684621">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Campfire_Amb" ID="{E0BD57DD-DE87-48B1-A7D6-DD78A515EAA8}" WorkUnitID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_Forest_Ambience" ID="{A65EFD84-6862-4E17-92B2-AEF83ADACB5D}">
+					<ChildrenList>
+						<Action Name="" ID="{51F9606A-54A8-454B-8C1C-954274C0296E}" ShortID="528457364">
+							<PropertyList>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Forest_Ambience" ID="{0567EF66-4AB4-4D4B-AC27-DCD0845FFAC1}" WorkUnitID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{48B75D74-4404-42DB-93FA-C4E8919E3724}" ShortID="566751753">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="36"/>
+								<Property Name="SeekPercent" Type="Real64" Value="100">
+									<ModifierList>
+										<ModifierInfo>
+											<Modifier Name="" ID="{8B03C4E7-C8C1-4F13-AC34-B4A41643E189}">
+												<PropertyList>
+													<Property Name="Enabled" Type="bool" Value="True"/>
+													<Property Name="Max" Type="Real64" Value="30"/>
+													<Property Name="Min" Type="Real64" Value="-52"/>
+												</PropertyList>
+											</Modifier>
+										</ModifierInfo>
+									</ModifierList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Forest_Ambience" ID="{0567EF66-4AB4-4D4B-AC27-DCD0845FFAC1}" WorkUnitID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_Forest_Ambience" ID="{DF919269-C803-4BF5-BDC6-F4CB3EB64AB6}">
+					<ChildrenList>
+						<Action Name="" ID="{639D6473-3F29-4663-A524-C08A6CDECA40}" ShortID="39903040">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Forest_Ambience" ID="{0567EF66-4AB4-4D4B-AC27-DCD0845FFAC1}" WorkUnitID="{DEC3A9E5-17C9-42D5-BACA-8C609E6FA1F7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

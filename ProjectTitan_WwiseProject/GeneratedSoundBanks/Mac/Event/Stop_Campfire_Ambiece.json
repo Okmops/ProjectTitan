@@ -1,0 +1,34 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "172",
+  "SoundBanks": [
+   {
+    "Id": "1414496544",
+    "Type": "Event",
+    "GUID": "{5C46AC3D-9576-4560-B7E6-86D996CD0A82}",
+    "Language": "SFX",
+    "Hash": "{F4F8989D-1EC4-B97E-534B-DBEF5438026A}",
+    "ObjectPath": "Stop_Campfire_Ambiece",
+    "ShortName": "Stop_Campfire_Ambiece",
+    "Path": "Event/Stop_Campfire_Ambiece.bnk",
+    "Events": [
+     {
+      "Id": "1414496544",
+      "Name": "Stop_Campfire_Ambiece",
+      "ObjectPath": "\\Events\\Default Work Unit\\Ambience\\Stop_Campfire_Ambiece",
+      "GUID": "{5C46AC3D-9576-4560-B7E6-86D996CD0A82}",
+      "Color": "13",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{A2E5F7A1-2915-E9DF-AA42-6F2D646EE0C7}"
+ }
+}
